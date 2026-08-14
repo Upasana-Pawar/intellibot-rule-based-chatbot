@@ -1,0 +1,42 @@
+User: Hello
+IntelliBot: Hey! How can I help?
+User: Can you tell me a few jokes
+IntelliBot: Why did Python go to therapy? Too many exceptions.
+User: can you give me a beautiful quote
+IntelliBot: Believe you can and you're halfway there.
+User: goodbye!
+IntelliBot: That's wonderful to hear!
+User: byee
+IntelliBot: Sorry, I didn't understand that.
+Type 'help' to view available commands.
+User: bye
+IntelliBot: Have an amazing day!
+User: Hello
+IntelliBot: Hey! How can I help?
+User: how are you feeling today?
+IntelliBot: Sorry, I didn't understand that.
+Type 'help' to view available commands.
+User: bye
+IntelliBot: Goodbye!
+User: Hello there
+IntelliBot: Hey! How can I help?
+User: I am Upasana
+IntelliBot: Nice to meet you, Upasana!
+User: I feel happy today
+IntelliBot: That's wonderful to hear!
+User: Calculate 9*9
+IntelliBot: Result: 81
+User: Tell me a joke
+IntelliBot: Programmers don't like nature. It has too many bugs.
+User: Give me a quote
+IntelliBot: Discipline beats motivation.
+User: Date
+IntelliBot: Today's Date: 14-08-2026
+User: Time
+IntelliBot: Current Time: 19:16:12
+User: Stats
+IntelliBot: Session Statistics
+------------------
+Messages exchanged: 9
+User: bye
+IntelliBot: Have an amazing day!
