@@ -373,14 +373,6 @@ Planned improvements include:
 
 ### Upasana Pawar
 
-**MSc Applied Computer Science & Artificial Intelligence**
-
-* AI Engineer Aspirant
-* Python Developer
-* Generative AI Enthusiast
-* Prompt Engineering Practitioner
-
-
 ---
 
 ## ⭐ Support
